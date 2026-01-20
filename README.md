@@ -1,3 +1,11 @@
+vercel app :- https://signtranslator-bay.vercel.app/
+
+
+
+
+
+
+
 # Sign Bridge - Sign Language Toolkit
 **Sign Bridge** is a comprehensive web application designed to bridge communication gaps by providing tools for sign language learning, conversion, and video creation.
  This React-based platform enables users to convert speech or text into expressive sign language animations, learn signs through interactive 3D avatars, and create engaging sign language videos.
